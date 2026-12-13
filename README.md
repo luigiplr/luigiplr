@@ -2,7 +2,7 @@
 
 ---
 
-> *Senior Staff Engineer. Web platforms, Node, infra.*
+> *Senior Staff Engineer building the platform behind Change.org.*
 
 — **CURRENTLY**<br>
 Senior Staff Engineer at [Change.org](https://www.change.org) · Victoria, Canada
