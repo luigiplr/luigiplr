@@ -1,17 +1,20 @@
-### Hi, I'm Luigi 👋
+# Luigi Poole
 
-Senior Staff Engineer at [Change.org](https://www.change.org), based in Victoria, Canada.
+---
 
-I build web products and the Node tooling behind them, mostly in TypeScript.
+> *Senior Staff Engineer. Web platforms, Node, infra.*
 
-**Open source I've written**
+— **CURRENTLY**<br>
+Senior Staff Engineer at [Change.org](https://www.change.org) · Victoria, Canada
 
-| Project | What it does |
-|---|---|
-| [node-openvpn](https://github.com/luigiplr/node-openvpn) | Talk to an OpenVPN instance from Node over its management interface |
-| [node-startup-manager](https://github.com/luigiplr/node-startup-manager) | Cross-platform startup / login item manager for Node |
-| [netify-jump](https://github.com/luigiplr/netify-jump) | Turns your computer into a Wi-Fi router and/or repeater *(archived)* |
-| [node-hotspot](https://github.com/luigiplr/node-hotspot) | Create and manage hotspots on Windows and macOS from Node *(archived)* |
-| [react-router-redux-rxjs-code-splitting](https://github.com/luigiplr/react-router-redux-rxjs-code-splitting) | Example of route-based code splitting with React Router, Redux and RxJS *(archived)* |
+— **ELSEWHERE**<br>
+[luigipoole.com](https://luigipoole.com) · [in/luigipoole](https://www.linkedin.com/in/luigipoole/)
 
-**Find me:** [luigipoole.com](https://luigipoole.com) · [LinkedIn](https://www.linkedin.com/in/luigipoole/)
+— **WORK**
+1. **[node-openvpn](https://github.com/luigiplr/node-openvpn)** — talk to an OpenVPN instance from Node over its management interface
+2. **[netify-jump](https://github.com/luigiplr/netify-jump)** — turns a computer into a Wi-Fi router and/or repeater
+3. **[node-startup-manager](https://github.com/luigiplr/node-startup-manager)** — cross-platform startup and login items for Node
+
+---
+
+<sub>on GitHub since 2015</sub>
