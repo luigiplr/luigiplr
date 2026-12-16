@@ -9,14 +9,12 @@ Senior Staff Software Engineer at [Change.org](https://www.change.org). I own th
 
 — **BUILDING**
 1. **[Clinicly](https://clinicly.ca)** — a search engine for wellness care in Canada: real prices, live openings and direct billing, gathered by data pipelines and AI
-2. **[Abuzz](https://map.abuzz.earth/vancouver-island-bc-canada)** — a live 3D map of Vancouver Island: traffic, ferries, flights, ships, buses, webcams and weather
-3. **[Tailfuse](https://tailfuse.com)** — run several Tailscale tailnets at once, with an MCP server for Claude
+2. **[Noveo](https://noveo.dev)** — a private AI app builder that runs in your browser, with Linux, Node, PHP and the agent compiled to WebAssembly
+3. **[AI Accounts](https://aiaccounts.app)** — run several Claude accounts side by side on one Mac, each with its own sign-in, chats and settings
+4. **[Tailfuse](https://tailfuse.com)** — run several Tailscale tailnets at once, with an MCP server for Claude
 
 — **PREVIOUSLY**<br>
 Engineering Lead at [MetaLab](https://metalab.com) (2022–24) and [Reelgood](https://reelgood.com) (2016–22) · desktop and networking work for [VPN.ht](https://vpn.ht) and the Decentralized Library of Alexandria (2015–16)
-
-— **OPEN SOURCE**<br>
-[node-openvpn](https://github.com/luigiplr/node-openvpn) · [netify-jump](https://github.com/luigiplr/netify-jump) · [node-hotspot](https://github.com/luigiplr/node-hotspot) · [node-startup-manager](https://github.com/luigiplr/node-startup-manager)
 
 — **ELSEWHERE**<br>
 [luigipoole.com](https://luigipoole.com) · [in/luigipoole](https://www.linkedin.com/in/luigipoole/) · [@luigiplr](https://x.com/luigiplr)
